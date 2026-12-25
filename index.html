@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MyNotes Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafaf6;--ink:#1c231c;--accent:#427000}
+@media(prefers-color-scheme:dark){:root{--bg:#0b0c0b;--ink:#edf0e8;--accent:#d0ff08}}
+body{background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,sans-serif;margin:auto;max-width:44rem;padding:clamp(20px,5vw,60px) 22px;overflow-wrap:anywhere}
+h1,h2{font:700 1.35rem/1.3 ui-monospace,monospace;letter-spacing:-.035em;margin-top:2em}
+h1{font-size:clamp(1.9rem,5vw,2.8rem);margin-top:.55em;color:var(--accent)}
+a{color:var(--accent);text-underline-offset:.2em}main{border-top:4px solid var(--accent)}
+</style></head><body><main>
+<h1>MyNotes Privacy Policy</h1>
+<p>Updated October 16, 2026. Applies to MyNotes on web and Android.</p>
+<h2>What the app stores</h2>
+<p>Google sign-in provides an account identifier, email address and, when available, a display name and profile image. Firebase Authentication manages sign-in. Google and the hosting provider process connection information needed to provide the service, such as IP addresses and request metadata.</p>
+<p>Your page titles, page bodies, tags, notebook names and colors are encrypted on your device before cloud synchronization. The service stores encrypted records and a password-protected vault key, together with technical identifiers, timestamps, record types and deletion markers needed for synchronization. Your vault password and recovery secret are not sent as readable values. Losing both your password and recovery kit can make your notes unrecoverable.</p>
+<h2>On your devices and in exported files</h2>
+<p>The browser stores encrypted notes, recovery drafts and local page history in IndexedDB. Appearance and reading-position preferences use browser storage. The offline app shell uses a service worker cache. Android stores notes in its local database and protects private key material using device security. Signing out locks access; it does not necessarily erase every local copy.</p>
+<p>Encrypted .mynotes and .vault backups remain protected by your vault credentials. Markdown exports contain readable private content. Files you export or share, and backups you place in optional cloud storage such as Google Drive, are under your control and may be subject to that provider’s policies. Images or camera input you choose to add become part of your notes; the app does not require access to your contacts or location.</p>
+<h2>Analytics, advertising and support</h2>
+<p>This version does not include advertising, product analytics, or client crash reporting. Hosting and authentication infrastructure can retain operational and security logs. If you contact support, share only the diagnostic details you choose. Never send your vault password, recovery secret or private note content.</p>
+<p>App verification uses Google reCAPTCHA Enterprise on the web and Play Integrity on Android. Google processes technical browser or device signals to protect the service from abuse. Its <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a> apply.</p>
+<h2>Deletion and your choices</h2>
+<p>When server-revision synchronization is enabled, the backend keeps metadata-only mutation receipts for retry safety. These receipts are scheduled for cleanup after seven days; they do not contain old note ciphertext. Current encrypted records are used for the change feed.</p>
+<p>Moving a page to Trash is reversible. Permanently removing a page erases its content on updated clients while retaining a synchronization marker. <a href="https://mynotes.kcpd.top/delete-account">Delete account</a> requests removal of the account and its cloud records. Exported files, separate cloud-drive backups and copies on offline devices need to be removed separately. A content-free deletion-job record can remain for processing and audit. Provider infrastructure logs follow the provider’s own retention controls.</p>
+<p>See <a href="https://mynotes.kcpd.top/support">Support</a> for the configured contact channel and recovery guidance.</p>
+<p>Contact <a href="mailto:support@vaulbyte.dev">support@vaulbyte.dev</a>.</p>
+</main></body></html>
